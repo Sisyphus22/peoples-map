@@ -12,3 +12,7 @@ An interactive map of how people spread and civilisations formed across Europe, 
 It's a learning map, not a textbook: dates and DNA figures are rounded estimates from mainstream research, and debated points are marked as such.
 
 Coastlines from Natural Earth (public domain).
+
+## Changing it
+
+The finished page is `index.html`. It's built from the pieces in [`source/`](source/): edit those, then run `python source/build.py`.
